@@ -1,0 +1,2 @@
+Olá, este é um arquivo de exemplo.
+Este arquivo foi criado para demonstrar a manipulação de arquivos em Python.

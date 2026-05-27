@@ -1,0 +1,5 @@
+# O que não queremos que seja versionado, como arquivos de configuração, 
+arquivos de teste, arquivos de log, etc. O .gitignore é um arquivo de texto 
+simples onde cada linha contém um padrão para os arquivos ou diretórios que devem ser 
+ignorados pelo Git. Por exemplo, se quisermos ignorar todos os arquivos .log, 
+podemos adicionar a seguinte linha ao nosso .gitignore.
