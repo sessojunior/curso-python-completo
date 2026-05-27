@@ -1,1 +1,0 @@
-# Arquivo que coloca as libs que vai instalar no projeto, para facilitar a instalação em outros ambientes
